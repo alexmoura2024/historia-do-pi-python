@@ -1,10 +1,10 @@
 # π — A História de um Número Infinito — Python
 
-Material complementar do livro de Alex Moura. Base editorial **RC10-R37**. Este repositório contém materiais computacionais, não o manuscrito integral.
+Material complementar do livro de Alex Moura. Base editorial **RC10-R38**. Este repositório contém materiais computacionais, não o manuscrito integral.
 
 ## Localize o código pelo capítulo
 
-Cada linha abaixo dá acesso direto ao **programa completo** (arquivo .py), aos exemplos impressos e ao notebook opcional. Os nomes dos laboratórios são os mesmos utilizados no livro. Os programas completos dos capítulos 1–15 constam do apêndice; os dos capítulos 16–18 estão nos próprios capítulos. As 24 listagens didáticas também estão disponíveis separadamente. Os 18 laboratórios e os 24 arquivos de exemplos foram conferidos na R35. Na R36, os dois scripts do capítulo 1 e seu notebook receberam revisão didática e foram sincronizados com os fontes do livro; Na R37, o capítulo 2 recebeu revisão didática equivalente, com laços explícitos, conversão inversa por restos e comparação de áreas. Os demais códigos foram preservados.
+Cada linha abaixo dá acesso direto ao **programa completo** (arquivo .py), aos exemplos impressos e ao notebook opcional. Os nomes dos laboratórios são os mesmos utilizados no livro. Os programas completos dos capítulos 1–15 constam do apêndice; os dos capítulos 16–18 estão nos próprios capítulos. As 24 listagens didáticas também estão disponíveis separadamente. Os 18 laboratórios e os 24 arquivos de exemplos foram conferidos na R35. Na R36, os dois scripts do capítulo 1 e seu notebook receberam revisão didática e foram sincronizados com os fontes do livro; Na R37, o capítulo 2 recebeu revisão didática equivalente, com laços explícitos, conversão inversa por restos e comparação de áreas. Na R38, os capítulos 3 e 4 receberam revisão didática: regra de Rhind, duplicações, aproximações da diagonal, lúnula e polígonos. Os demais códigos foram preservados.
 
 | Capítulo | Programa completo (.py) | Códigos impressos | Notebook opcional |
 |---|---|---|---|
