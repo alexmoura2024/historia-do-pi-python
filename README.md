@@ -1,40 +1,53 @@
 # π — A História de um Número Infinito — Python
 
-Material complementar do livro de Alex Moura. Base editorial RC10-R13. Este repositório contém apenas materiais computacionais, não o manuscrito integral.
+Material complementar do livro de Alex Moura. Base editorial **RC10-R35**. Este repositório contém materiais computacionais, não o manuscrito integral.
 
-## Como utilizar
+## Localize o código pelo capítulo
 
-Os 18 laboratórios canônicos são autônomos em notebook. Abra no Colab ou Jupyter e execute as células na ordem indicada. Para execução local dos scripts, baixe o ZIP do GitHub ou clone o repositório, entre na raiz e execute `python laboratorio.py` (capítulo 1) ou `python laboratorio_02.py` etc. Mantenha os arquivos auxiliares juntos. Os dois notebooks complementares podem exigir `mpmath`; instale as dependências de `requirements.txt` quando necessário. Execute sem `-O`.
+Cada linha abaixo dá acesso direto ao **programa completo** (arquivo .py), aos exemplos impressos e ao notebook opcional. Os nomes dos laboratórios são os mesmos utilizados no livro. Os programas completos dos capítulos 1–15 constam do apêndice da R35; os dos capítulos 16–18 estão nos próprios capítulos. As 24 listagens didáticas também estão disponíveis separadamente. Os 18 laboratórios e os 24 arquivos de exemplos foram conferidos por identidade de conteúdo com os fontes da edição RC10-R34, preservados na R35.
 
-## Códigos e notebooks
-
-| Capítulo | Listagens impressas | Laboratório completo | Colab |
+| Capítulo | Programa completo (.py) | Códigos impressos | Notebook opcional |
 |---|---|---|---|
-| 01 | [Códigos](exemplos_do_livro/cap01/) | [laboratorio.py](laboratorio.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_01_RC10.ipynb) |
-| 02 | [Códigos](exemplos_do_livro/cap02/) | [laboratorio_02.py](laboratorio_02.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_02_RC10.ipynb) |
-| 03 | [Códigos](exemplos_do_livro/cap03/) | [laboratorio_03.py](laboratorio_03.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_03_RC10.ipynb) |
-| 04 | [Códigos](exemplos_do_livro/cap04/) | [laboratorio_04.py](laboratorio_04.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_04_RC10.ipynb) |
-| 05 | [Códigos](exemplos_do_livro/cap05/) | [laboratorio_05.py](laboratorio_05.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_05_RC10.ipynb) |
-| 06 | [Códigos](exemplos_do_livro/cap06/) | [laboratorio_06.py](laboratorio_06.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_06_RC10.ipynb) |
-| 07 | [Códigos](exemplos_do_livro/cap07/) | [laboratorio_07.py](laboratorio_07.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_07_RC10.ipynb) |
-| 08 | [Códigos](exemplos_do_livro/cap08/) | [laboratorio_08.py](laboratorio_08.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_08_RC10.ipynb) |
-| 09 | [Códigos](exemplos_do_livro/cap09/) | [laboratorio_09.py](laboratorio_09.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_09_RC10.ipynb) |
-| 10 | [Códigos](exemplos_do_livro/cap10/) | [laboratorio_10.py](laboratorio_10.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_10_RC10.ipynb) |
-| 11 | [Códigos](exemplos_do_livro/cap11/) | [laboratorio_11.py](laboratorio_11.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_11_RC10.ipynb) |
-| 12 | [Códigos](exemplos_do_livro/cap12/) | [laboratorio_12.py](laboratorio_12.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_12_RC10.ipynb) |
-| 13 | [Códigos](exemplos_do_livro/cap13/) | [laboratorio_13.py](laboratorio_13.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_13_RC10.ipynb) |
-| 14 | [Códigos](exemplos_do_livro/cap14/) | [laboratorio_14.py](laboratorio_14.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_14_RC10.ipynb) |
-| 15 | [Códigos](exemplos_do_livro/cap15/) | [laboratorio_15.py](laboratorio_15.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_15_RC10.ipynb) |
-| 16 | [Códigos](exemplos_do_livro/cap16/) | [laboratorio_16.py](laboratorio_16.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_16_RC10.ipynb) |
-| 17 | [Códigos](exemplos_do_livro/cap17/) | [laboratorio_17.py](laboratorio_17.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_17_RC10.ipynb) |
-| 18 | [Códigos](exemplos_do_livro/cap18/) | [laboratorio_18.py](laboratorio_18.py) | [Abrir no Colab](https://colab.research.google.com/github/alexmoura2024/historia-do-pi-python/blob/main/notebooks/Pi_Laboratorio_18_RC10.ipynb) |
+| 01 — O nascimento da geometria | [laboratorio.py](laboratorio.py) | [Código 1.1](exemplos_do_livro/cap01/codigo_01_01.py) | [Notebook](notebooks/Pi_Laboratorio_01_RC10.ipynb) |
+| 02 — Mesopotâmia | [laboratorio_02.py](laboratorio_02.py) | [Código 2.1](exemplos_do_livro/cap02/codigo_02_01.py) | [Notebook](notebooks/Pi_Laboratorio_02_RC10.ipynb) |
+| 03 — Papiro de Rhind | [laboratorio_03.py](laboratorio_03.py) | [Código 3.1](exemplos_do_livro/cap03/codigo_03_01.py) · [Código 3.2](exemplos_do_livro/cap03/codigo_03_02.py) | [Notebook](notebooks/Pi_Laboratorio_03_RC10.ipynb) |
+| 04 — Matemática grega | [laboratorio_04.py](laboratorio_04.py) | [Código 4.1](exemplos_do_livro/cap04/codigo_04_01.py) | [Notebook](notebooks/Pi_Laboratorio_04_RC10.ipynb) |
+| 05 — Arquimedes | [laboratorio_05.py](laboratorio_05.py) | [Código 5.1](exemplos_do_livro/cap05/codigo_05_01.py) · [Código 5.2](exemplos_do_livro/cap05/codigo_05_02.py) | [Notebook](notebooks/Pi_Laboratorio_05_RC10.ipynb) |
+| 06 — Matemática chinesa | [laboratorio_06.py](laboratorio_06.py) | [Código 6.1](exemplos_do_livro/cap06/codigo_06_01.py) | [Notebook](notebooks/Pi_Laboratorio_06_RC10.ipynb) |
+| 07 — Matemática indiana | [laboratorio_07.py](laboratorio_07.py) | [Código 7.1](exemplos_do_livro/cap07/codigo_07_01.py) · [Código 7.2](exemplos_do_livro/cap07/codigo_07_02.py) | [Notebook](notebooks/Pi_Laboratorio_07_RC10.ipynb) |
+| 08 — Mundo islâmico | [laboratorio_08.py](laboratorio_08.py) | [Código 8.1](exemplos_do_livro/cap08/codigo_08_01.py) | [Notebook](notebooks/Pi_Laboratorio_08_RC10.ipynb) |
+| 09 — Renascimento e produtos infinitos | [laboratorio_09.py](laboratorio_09.py) | [Código 9.1](exemplos_do_livro/cap09/codigo_09_01.py) · [Código 9.2](exemplos_do_livro/cap09/codigo_09_02.py) | [Notebook](notebooks/Pi_Laboratorio_09_RC10.ipynb) |
+| 10 — Newton, Gregory, Leibniz e Machin | [laboratorio_10.py](laboratorio_10.py) | [Código 10.1](exemplos_do_livro/cap10/codigo_10_01.py) | [Notebook](notebooks/Pi_Laboratorio_10_RC10.ipynb) |
+| 11 — Euler | [laboratorio_11.py](laboratorio_11.py) | [Código 11.1](exemplos_do_livro/cap11/codigo_11_01.py) | [Notebook](notebooks/Pi_Laboratorio_11_RC10.ipynb) |
+| 12 — Lambert | [laboratorio_12.py](laboratorio_12.py) | [Código 12.1](exemplos_do_livro/cap12/codigo_12_01.py) | [Notebook](notebooks/Pi_Laboratorio_12_RC10.ipynb) |
+| 13 — Lindemann | [laboratorio_13.py](laboratorio_13.py) | [Código 13.1](exemplos_do_livro/cap13/codigo_13_01.py) | [Notebook](notebooks/Pi_Laboratorio_13_RC10.ipynb) |
+| 14 — Ramanujan | [laboratorio_14.py](laboratorio_14.py) | [Código 14.1](exemplos_do_livro/cap14/codigo_14_01.py) | [Notebook](notebooks/Pi_Laboratorio_14_RC10.ipynb) |
+| 15 — Probabilidade e estatística | [laboratorio_15.py](laboratorio_15.py) | [Código 15.1](exemplos_do_livro/cap15/codigo_15_01.py) | [Notebook](notebooks/Pi_Laboratorio_15_RC10.ipynb) |
+| 16 — Física e natureza | [laboratorio_16.py](laboratorio_16.py) | [Código 16.1](exemplos_do_livro/cap16/codigo_16_01.py) | [Notebook](notebooks/Pi_Laboratorio_16_RC10.ipynb) |
+| 17 — Era computacional | [laboratorio_17.py](laboratorio_17.py) | [Código 17.1](exemplos_do_livro/cap17/codigo_17_01.py) · [Código 17.2](exemplos_do_livro/cap17/codigo_17_02.py) · [Código 17.3](exemplos_do_livro/cap17/codigo_17_03.py) | [Notebook](notebooks/Pi_Laboratorio_17_RC10.ipynb) |
+| 18 — Mistérios que permanecem | [laboratorio_18.py](laboratorio_18.py) | [Código 18.1](exemplos_do_livro/cap18/codigo_18_01.py) | [Notebook](notebooks/Pi_Laboratorio_18_RC10.ipynb) |
 
-## Complementos
+## Como executar
+
+1. Abra o arquivo desejado na tabela para visualizar ou copiar o código. Para obter todos os arquivos juntos, use **Code → Download ZIP** na página inicial do repositório ou clone-o.
+2. Use Python 3 no ambiente de sua preferência. Não é necessária uma plataforma específica.
+3. Preserve os arquivos na mesma pasta para que as importações locais funcionem. Por exemplo, na raiz do repositório, execute `python laboratorio_04.py` para o capítulo 4; no capítulo 1, execute `python laboratorio.py`.
+4. Execute sem a opção `-O`, que desativa os testes com `assert`. Consulte `requirements.txt` quando utilizar dependências adicionais.
+5. Os notebooks são opcionais. Se preferir esse formato, abra o arquivo .ipynb em um ambiente compatível e execute as células em ordem.
+
+### Dependências entre os laboratórios
+
+- Capítulo 9: utiliza o laboratório 8.
+- Capítulos 11, 12, 13, 14 e 17: utilizam o laboratório 10.
+- Capítulo 18: utiliza o laboratório 17 e, indiretamente, o 10.
+- Alguns exemplos impressos são trechos consecutivos; execute-os na ordem do livro ou utilize o programa completo correspondente.
+
+## Complementos e rastreabilidade
 
 - [Algoritmos e certificação](laboratorios/LAB17_algoritmos.ipynb)
 - [Frequências e normalidade](laboratorios/LAB18_normalidade.ipynb)
 - [Resultados e certificados](resultados/)
-- [Matriz de rastreabilidade](MATRIZ_CODIGOS.csv)
+- [Matriz de rastreabilidade das 24 listagens](MATRIZ_CODIGOS.csv)
 - [Erratas](ERRATAS.md)
 
-As experiências de frequência não demonstram normalidade; aproximações de ponto flutuante não são certificados. Execução real no Colab ainda não homologada. A versão de distribuição e a licença devem ser aprovadas pelo autor; disponibilização pública não significa autorização irrestrita de redistribuição.
+A verificação computacional não substitui uma demonstração matemática. Experiências de frequência não demonstram normalidade; aproximações de ponto flutuante não são certificados. A licença deve ser aprovada pelo autor; disponibilização pública não implica autorização irrestrita de redistribuição.
