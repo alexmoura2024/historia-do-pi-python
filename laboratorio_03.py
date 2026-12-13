@@ -1,4 +1,4 @@
-"""Capítulo 3: regra de Rhind e duplicações."""
+# Experimento 1: regra de Rhind.
 from fractions import Fraction
 from math import pi
 
@@ -6,32 +6,39 @@ def area_rhind(d):
     d = Fraction(d)
     if d < 0:
         raise ValueError("diametro negativo")
-    return (d - d / 9)**2
+    lado = d - d / 9
+    return lado**2
 
-p_r = Fraction(256, 81)
-print("pi aproximado:", p_r, float(p_r))
-for d in [1, 9, 18, 90]:
-    ar = float(area_rhind(d))
+p_r = 4 * area_rhind(1)
+assert p_r == Fraction(256, 81)
+print("Pi aproximado:", p_r)
+print("d      Rhind      Euclides     Erro %")
+for d in (1, 9, 18, 90):
+    area_exata = area_rhind(d)
+    ar = float(area_exata)
     ae = pi * d**2 / 4
+    erro = 100 * (ar / ae - 1)
     print(d, f"{ar:.6f}", f"{ae:.6f}",
-          f"{100*(ar/ae - 1):.6f}%")
+          f"{erro:.6f}%")
 
 assert area_rhind(9) == 64
 assert area_rhind(18) == 256
-assert 4 * area_rhind(1) == p_r
 
-
+# Experimento 2: duplicacao e soma.
 def multiplicar(a, b):
-    if not isinstance(a, int) or a < 0:
+    if type(a) is not int or a < 0:
         raise ValueError("a deve ser inteiro >= 0")
+    if type(b) is not int:
+        raise ValueError("b deve ser inteiro")
     total = 0
-    while a:
+    while a > 0:
         if a % 2 == 1:
             total += b
         a //= 2
         b *= 2
     return total
 
+print("13 x 8 =", multiplicar(13, 8))
 assert multiplicar(13, 8) == 104
 assert multiplicar(8, 8) == 64
 assert multiplicar(0, 9) == 0
