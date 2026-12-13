@@ -1,5 +1,5 @@
 codigo,arquivo,origem,sha256
-1.1,exemplos_do_livro/cap01/codigo_01_01.py,capitulos/01.tex,b2bab0cb1047235f26950aa360f90f4bb82e28d71d16b35fbd6ef1971c64a40e
+1.1,exemplos_do_livro/cap01/codigo_01_01.py,capitulos/01.tex,a20606748a141290d49d1a81bcb5b1452c79d08cab65931eaea4a99c0afecd33
 2.1,exemplos_do_livro/cap02/codigo_02_01.py,capitulos/02.tex,cd7503d8323b2248a92f18cb338c8914be0e684b912bf490d83937a73462eec7
 3.1,exemplos_do_livro/cap03/codigo_03_01.py,capitulos/03.tex,082e7cbe90876762b38d643c8759838e916a77b49a9add93b6a64516d836fc7f
 3.2,exemplos_do_livro/cap03/codigo_03_02.py,capitulos/03.tex,fb23a9db57a8f746858d9039dca732e559d69e8d128f0b091be8f5e36b803403
