@@ -1,10 +1,10 @@
 # π — A História de um Número Infinito — Python
 
-Material complementar do livro de Alex Moura. Base editorial **RC10-R35**. Este repositório contém materiais computacionais, não o manuscrito integral.
+Material complementar do livro de Alex Moura. Base editorial **RC10-R36**. Este repositório contém materiais computacionais, não o manuscrito integral.
 
 ## Localize o código pelo capítulo
 
-Cada linha abaixo dá acesso direto ao **programa completo** (arquivo .py), aos exemplos impressos e ao notebook opcional. Os nomes dos laboratórios são os mesmos utilizados no livro. Os programas completos dos capítulos 1–15 constam do apêndice da R35; os dos capítulos 16–18 estão nos próprios capítulos. As 24 listagens didáticas também estão disponíveis separadamente. Os 18 laboratórios e os 24 arquivos de exemplos foram conferidos por identidade de conteúdo com os fontes da edição RC10-R34, preservados na R35.
+Cada linha abaixo dá acesso direto ao **programa completo** (arquivo .py), aos exemplos impressos e ao notebook opcional. Os nomes dos laboratórios são os mesmos utilizados no livro. Os programas completos dos capítulos 1–15 constam do apêndice; os dos capítulos 16–18 estão nos próprios capítulos. As 24 listagens didáticas também estão disponíveis separadamente. Os 18 laboratórios e os 24 arquivos de exemplos foram conferidos na R35. Na R36, os dois scripts do capítulo 1 e seu notebook receberam revisão didática e foram sincronizados com os fontes do livro; os demais códigos foram preservados.
 
 | Capítulo | Programa completo (.py) | Códigos impressos | Notebook opcional |
 |---|---|---|---|
