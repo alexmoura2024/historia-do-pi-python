@@ -5,17 +5,21 @@ from math import factorial
 
 def basel(n):
     if type(n) is not int or n < 1:
-        raise ValueError("Invalid term count")
-    s = sum((F(1,k*k) for k in range(1,n+1)),F(0))
-    return s+F(1,n+1),s+F(1,n)
+        raise ValueError("Numero de termos invalido")
+    s = F(0)
+    for k in range(1, n+1):
+        s += F(1, k*k)
+    inferior = s + F(1, n+1)
+    superior = s + F(1, n)
+    return inferior, superior
 
 
 def exp_i(n,x):
     if type(n) is not int or n < 1 or type(x) not in (F, int):
-        raise ValueError("Require exact x and positive n")
+        raise ValueError("Use x exato e n positivo")
     x = F(x)
     if not 0 <= x < n+1:
-        raise ValueError("Invalid tail bound domain")
+        raise ValueError("Dominio da cota da cauda invalido")
     # partial exponential series at i*x, exact real/imaginary parts
     a=b=F(0)
     for k in range(n):
@@ -29,18 +33,19 @@ def exp_i(n,x):
 
 if __name__=='__main__':
     l,u=machin(40)
+    print('Termos   Inferior   Superior   Largura')
     for n in (10,100,1000):
         a,b=basel(n)
         if not a < l*l/6 < u*u/6 < b:
-            raise ValueError("Inconsistent bounds")
+            raise ValueError("Limites inconsistentes")
         print(n, float(a),float(b),float(b-a))
     x=(l+u)/2
     a,b,e=exp_i(60,x)
     # Lipschitz bound |exp(ix)-exp(i*pi)| <= |x-pi|
     err=e+(u-l)/2
     if (a+1)**2+b*b >= err**2:
-        raise ValueError("Complex enclosure failed")
-    print('Euler identity enclosure radius:',float(err))
+        raise ValueError("Certificacao complexa falhou")
+    print('Raio certificado de erro:', float(err))
     if err >= F(1,10**50):
-        raise ValueError("Insufficient precision")
-    print('All checks passed.')
+        raise ValueError("Precisao insuficiente")
+    print('Todos os testes passaram.')
