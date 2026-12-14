@@ -11,7 +11,8 @@ if __name__=='__main__':
     s=prefix(*chudnovsky(75,1000),1000)[1:]
     assert len(s)==1000
     counts=Counter(s)
-    print('digit counts:',[counts[str(i)] for i in range(10)])
+    print("Contagens de 0 a 9:", [counts[str(i)] for i in range(10)])
+    print("N, qui-quadrado, pares distintos")
     for n in (100,500,1000):
         c=Counter(s[:n]); expected=n/10
         chi=sum((c[str(i)]-expected)**2/expected for i in range(10))
