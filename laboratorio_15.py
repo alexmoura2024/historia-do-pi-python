@@ -71,6 +71,7 @@ def gaussian_simpson(a=8,n=2000):
     return h/3*(f(-a)+f(a)+sum((4 if i%2 else 2)*f(-a+i*h) for i in range(1,n)))
 
 if __name__=='__main__':
+    print("Metodo, N, (contagem, pi, intervalo)")
     for n in (1000,10000,100000):
         print('disk',n,disk(n))
         print('buffon',n,buffon(n))
