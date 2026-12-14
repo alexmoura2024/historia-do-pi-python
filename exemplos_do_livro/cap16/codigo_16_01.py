@@ -27,9 +27,11 @@ def pendulum(theta, n=4000, L=1.0, g=9.81):
     return 4*sqrt(L/g)*h*s/3
 
 if __name__ == '__main__':
+    print("N, frequencia (Hz), erro absoluto")
     for n in (10,20,40,80):
         f=mode(n,1)
         print(n, f, abs(f-.5))
+    print("Graus, periodo (s), T/T0")
     T0=2*pi/sqrt(9.81)
     for deg in (5,30,60,90):
         T=pendulum(deg*pi/180)
