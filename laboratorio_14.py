@@ -46,7 +46,8 @@ if __name__=='__main__':
     a,b=machin(120)
     if decimal_cell(l,u,100) != decimal_cell(a,b,100):
         raise ArithmeticError("Incompatible rounded values")
-    print('100 decimal places certified:',rounded(l,100))
+    digitos = str(rounded(l,100))
+    print("Pi, 100 casas:", digitos[0]+"."+digitos[1:])
     for k in range(20):
         t=F(factorial(4*k)*(1103+26390*k),factorial(k)**4*396**(4*k))
         nxt=F(factorial(4*(k+1))*(1103+26390*(k+1)),factorial(k+1)**4*396**(4*(k+1)))
