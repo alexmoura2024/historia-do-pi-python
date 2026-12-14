@@ -22,4 +22,5 @@ def bounds(n, digits=150):
 
 l, u = bounds(13)
 from laboratorio_10 import decimal_cell
-print(decimal_cell(l, u, 100))
+digitos = str(decimal_cell(l, u, 100))
+print(digitos[0] + "." + digitos[1:])
