@@ -28,5 +28,6 @@ def needle(n, seed=2026):
         k += rng.random() <= abs(y)/sqrt(r2)
     return k, 2*n/k if k else None
 
+print("N, (disco: contagem, pi), (agulha: contagem, pi)")
 for n in (1000, 10000, 100000):
     print(n, disk(n), needle(n))
