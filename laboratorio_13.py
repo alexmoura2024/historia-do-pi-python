@@ -30,6 +30,7 @@ def area_error(r,l,u):
 
 if __name__=='__main__':
     l,u=machin(40)
+    print("Fracao, sentido, erro de area, erro do lado")
     pl,pu=sqrt_bounds(l)[0],sqrt_bounds(u)[1]
     for r in (F(3),F(22,7),F(355,113),F(103993,33102),F(333,106)):
         el,eu=area_error(r,l,u)
